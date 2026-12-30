@@ -1,52 +1,42 @@
 {
   "name": "global-vaccine-coverage",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
+    "dev": "vite",
+    "build": "npm run type-check && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
   },
   "dependencies": {
-    "@highcharts/map-collection": "^1.1.3",
-    "axios": "^0.24.0",
-    "core-js": "^3.6.5",
-    "highcharts": "^9.3.1",
-    "highcharts-vue": "^1.4.0",
-    "vue": "^2.6.11",
-    "vuetify": "^2.4.0"
+    "@highcharts/map-collection": "^2.3.3",
+    "@mdi/font": "^7.4.47",
+    "axios": "^1.23.0",
+    "highcharts": "^13.1.1",
+    "highcharts-vue": "^2.0.3",
+    "vue": "^3.5.48",
+    "vuetify": "^4.4.2"
   },
   "devDependencies": {
-    "@mdi/font": "^6.4.95",
-    "@vue/cli-plugin-babel": "~4.5.0",
-    "@vue/cli-plugin-eslint": "~4.5.0",
-    "@vue/cli-service": "~4.5.0",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^6.7.2",
-    "eslint-plugin-vue": "^6.2.2",
-    "sass": "~1.32.0",
-    "sass-loader": "^10.0.0",
-    "vue-cli-plugin-vuetify": "~2.4.3",
-    "vue-template-compiler": "^2.6.11",
-    "vuetify-loader": "^1.7.0"
-  },
-  "eslintConfig": {
-    "root": true,
-    "env": {
-      "node": true
-    },
-    "extends": [
-      "plugin:vue/essential",
-      "eslint:recommended"
-    ],
-    "parserOptions": {
-      "parser": "babel-eslint"
-    },
-    "rules": {}
-  },
-  "browserslist": [
-    "> 1%",
-    "last 2 versions",
-    "not dead"
-  ]
+    "@types/node": "^24.19.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "jsdom": "^29.1.1",
+    "sass-embedded": "^1.109.0",
+    "typescript": "~6.0",
+    "vite": "^8.4.6",
+    "vite-plugin-vuetify": "^2.1.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.5"
+  }
 }

@@ -1,0 +1,39 @@
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-weight: 400;
+  font-display: swap;
+  src: url('@/assets/fonts/Source-Sans-Pro/SourceSansPro-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Source Sans Pro';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@/assets/fonts/Source-Sans-Pro/SourceSansPro-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-weight: 600;
+  font-display: swap;
+  src: url('@/assets/fonts/Poppins/Poppins-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@/assets/fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+}
+
+.v-application {
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+.heading {
+  font-family: 'Poppins', sans-serif;
+}
+
+.v-application :is(h1, p) {
+  margin: 0;
+}
