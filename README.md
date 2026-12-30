@@ -1,24 +1,16 @@
 # global-vaccine-coverage
 
-## Project setup
+Vue 3, Vuetify 4, Highcharts and TypeScript. Needs Node 22.12 or newer.
+
+Data comes from [disease.sh](https://disease.sh). Its vaccine figures stop at 21 July 2025.
+
+## Commands
+
 ```
 npm install
-```
-
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
-
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
+npm run dev         # local dev server
+npm run build       # type check and build into dist/
+npm run preview     # serve the build
+npm run test
 npm run lint
 ```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
